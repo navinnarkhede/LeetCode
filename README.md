@@ -11,9 +11,9 @@ A collection of my **LeetCode solutions** focused on mastering **Data Structures
 | Difficulty | Solved |
 |---|---:|
 | 🟢 Easy | 4 |
-| 🟡 Medium | 2 |
+| 🟡 Medium | 3 |
 | 🔴 Hard | 0 |
-| **Total** | **6** |
+| **Total** | **7** |
 
 ---
 
@@ -23,6 +23,7 @@ A collection of my **LeetCode solutions** focused on mastering **Data Structures
 |---|---|---|---|---|---|
 | 0001 | [Two Sum](https://github.com/navinnarkhede/LeetCode/tree/main/0001-two-sum) | 🟢 Easy | HashMap | O(n) | O(n) |
 | 0015 | [3Sum](https://github.com/navinnarkhede/LeetCode/tree/main/0015-3sum) | 🟡 Medium | Sorting · Two Pointers | O(n²) | O(1)* |
+| 0016 | [3Sum Closest](https://github.com/navinnarkhede/LeetCode/tree/main/0016-3sum-closest) | 🟡 Medium | Sorting · Two Pointers | O(n²) | O(1)* |
 | 0026 | [Remove Duplicates from Sorted Array](https://github.com/navinnarkhede/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array) | 🟢 Easy | Two Pointers | O(n) | O(1) |
 | 0088 | [Merge Sorted Array](https://github.com/navinnarkhede/LeetCode/tree/main/0088-merge-sorted-array) | 🟢 Easy | Two Pointers | O(m+n) | O(1) |
 | 0167 | [Two Sum II – Input Array Is Sorted](https://github.com/navinnarkhede/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted) | 🟡 Medium | Two Pointers · Binary Search | O(n) | O(1) |
@@ -41,6 +42,7 @@ A collection of my **LeetCode solutions** focused on mastering **Data Structures
 ### 🔹 Two Pointers
 
 - [0015 — 3Sum](https://github.com/navinnarkhede/LeetCode/tree/main/0015-3sum)
+- [0016 — 3Sum Closest](https://github.com/navinnarkhede/LeetCode/tree/main/0016-3sum-closest)
 - [0026 — Remove Duplicates from Sorted Array](https://github.com/navinnarkhede/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array)
 - [0088 — Merge Sorted Array](https://github.com/navinnarkhede/LeetCode/tree/main/0088-merge-sorted-array)
 - [0167 — Two Sum II – Input Array Is Sorted](https://github.com/navinnarkhede/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted)
@@ -53,11 +55,13 @@ A collection of my **LeetCode solutions** focused on mastering **Data Structures
 ### 🔹 Sorting
 
 - [0015 — 3Sum](https://github.com/navinnarkhede/LeetCode/tree/main/0015-3sum)
+- [0016 — 3Sum Closest](https://github.com/navinnarkhede/LeetCode/tree/main/0016-3sum-closest)
 
 ### 🔹 Arrays
 
 - [0001 — Two Sum](https://github.com/navinnarkhede/LeetCode/tree/main/0001-two-sum)
 - [0015 — 3Sum](https://github.com/navinnarkhede/LeetCode/tree/main/0015-3sum)
+- [0016 — 3Sum Closest](https://github.com/navinnarkhede/LeetCode/tree/main/0016-3sum-closest)
 - [0026 — Remove Duplicates from Sorted Array](https://github.com/navinnarkhede/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array)
 - [0088 — Merge Sorted Array](https://github.com/navinnarkhede/LeetCode/tree/main/0088-merge-sorted-array)
 - [0167 — Two Sum II – Input Array Is Sorted](https://github.com/navinnarkhede/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted)
@@ -69,11 +73,11 @@ A collection of my **LeetCode solutions** focused on mastering **Data Structures
 
 | Topic | Problems |
 |---|---:|
-| Arrays | 6 |
-| Two Pointers | 5 |
+| Arrays | 7 |
+| Two Pointers | 6 |
 | HashMap | 1 |
 | Binary Search | 1 |
-| Sorting | 1 |
+| Sorting | 2 |
 
 ---
 
@@ -132,6 +136,7 @@ LeetCode/
 │
 ├── 0001-two-sum/
 ├── 0015-3sum/
+├── 0016-3sum-closest/
 ├── 0026-remove-duplicates-from-sorted-array/
 ├── 0088-merge-sorted-array/
 ├── 0167-two-sum-ii-input-array-is-sorted/
