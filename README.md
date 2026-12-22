@@ -150,6 +150,7 @@ LeetCode/
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/navinnarkhede/LeetCode/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/navinnarkhede/LeetCode/tree/master/0049-group-anagrams) |
 ## Two Pointers
 |  |
 | ------- |
@@ -158,4 +159,13 @@ LeetCode/
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/navinnarkhede/LeetCode/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/navinnarkhede/LeetCode/tree/master/0049-group-anagrams) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/navinnarkhede/LeetCode/tree/master/0049-group-anagrams) |
+## String
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/navinnarkhede/LeetCode/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
